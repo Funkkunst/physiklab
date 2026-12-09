@@ -1,0 +1,55 @@
+{
+  "film": "linse",
+  "total": 65.868,
+  "timings": [
+    {
+      "id": "s1",
+      "start": 0,
+      "duration": 8.105,
+      "audioStart": 0.38,
+      "audio": 7.105
+    },
+    {
+      "id": "s2",
+      "start": 8.105,
+      "duration": 10.288,
+      "audioStart": 8.485000000000001,
+      "audio": 9.288
+    },
+    {
+      "id": "s3",
+      "start": 18.393,
+      "duration": 10.056,
+      "audioStart": 18.773,
+      "audio": 9.056
+    },
+    {
+      "id": "s4",
+      "start": 28.448999999999998,
+      "duration": 10.195,
+      "audioStart": 28.828999999999997,
+      "audio": 9.195
+    },
+    {
+      "id": "s5",
+      "start": 38.644,
+      "duration": 11.635,
+      "audioStart": 39.024,
+      "audio": 10.635
+    },
+    {
+      "id": "s6",
+      "start": 50.278999999999996,
+      "duration": 8.802,
+      "audioStart": 50.659,
+      "audio": 7.802
+    },
+    {
+      "id": "s7",
+      "start": 59.080999999999996,
+      "duration": 6.387,
+      "audioStart": 59.461,
+      "audio": 5.387
+    }
+  ]
+}

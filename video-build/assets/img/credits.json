@@ -1,0 +1,128 @@
+{
+  "sprint": {
+    "file": "File:Brussels, Memorial Van Damme, Usain Bolt (14697330331).jpg",
+    "name": "sprint.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Brussels,_Memorial_Van_Damme,_Usain_Bolt_(14697330331).jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "artist": "Arian Zwegers",
+    "credit": "Arian Zwegers from Brussels, Belgium"
+  },
+  "speedometer": {
+    "file": "File:Speedometer (kmh).JPG",
+    "name": "speedometer.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Speedometer_(kmh).JPG",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "artist": "Bluescan sv.wiki",
+    "credit": ""
+  },
+  "ice": {
+    "file": "File:ICE Klasse 412 in Fulda-20250525-RM-154729.jpg",
+    "name": "ice.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ICE_Klasse_412_in_Fulda-20250525-RM-154729.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Reinhold Möller (Ermell)",
+    "credit": ""
+  },
+  "newton": {
+    "file": "File:Sir Isaac Newton (1643-1727).jpg",
+    "name": "newton.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Sir_Isaac_Newton_(1643-1727).jpg",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "artist": "Godfrey Kneller",
+    "credit": ""
+  },
+  "rocket": {
+    "file": "File:Webb Liftoff on Ariane 5 (potm2201a).jpeg",
+    "name": "rocket.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Webb_Liftoff_on_Ariane_5_(potm2201a).jpeg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "artist": "ESA/CNES/Arianespace/Optique Vidéo du CSG – JM Guillon",
+    "credit": ""
+  },
+  "apple": {
+    "file": "File:Red Apple.jpg",
+    "name": "apple.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "artist": "Abhijit Tembhekar",
+    "credit": "Abhijit Tembhekar from Mumbai, India"
+  },
+  "battery": {
+    "file": "File:AA VARTA battery-side PNr°0782.jpg",
+    "name": "battery.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:AA_VARTA_battery-side_PNr%C2%B00782.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "D-Kuru",
+    "credit": ""
+  },
+  "bulb": {
+    "file": "File:Lamp with lit incandescent light bulb and black background.jpg",
+    "name": "bulb.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lamp_with_lit_incandescent_light_bulb_and_black_background.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Basile Morin",
+    "credit": ""
+  },
+  "circuit": {
+    "file": "File:Portable AM FM radio inside macro 0727 09.JPG",
+    "name": "circuit.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Portable_AM_FM_radio_inside_macro_0727_09.JPG",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Mhzk1600",
+    "credit": ""
+  },
+  "cameralens": {
+    "file": "File:Lens Nikkor 18-70mm.jpg",
+    "name": "cameralens.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lens_Nikkor_18-70mm.jpg",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "artist": "Wikimedia Commons",
+    "credit": ""
+  },
+  "eye": {
+    "file": "File:Iris of the Human Eye.jpg",
+    "name": "eye.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Iris_of_the_Human_Eye.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Mcorrens",
+    "credit": ""
+  },
+  "magnifier": {
+    "file": "File:Magnifying glass on the page of a book.jpg",
+    "name": "magnifier.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Magnifying_glass_on_the_page_of_a_book.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Karbyn",
+    "credit": ""
+  },
+  "telescope": {
+    "file": "File:Zeiss2.jpg",
+    "name": "telescope.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Zeiss2.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Bori64",
+    "credit": ""
+  },
+  "car": {
+    "file": "File:Driving car on a road.jpg",
+    "name": "car.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Driving_car_on_a_road.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "artist": "Tenasan",
+    "credit": ""
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "film": "bewegung",
+  "total": 66.75,
+  "timings": [
+    {
+      "id": "s1",
+      "start": 0,
+      "duration": 9.266,
+      "audioStart": 0.38,
+      "audio": 8.266
+    },
+    {
+      "id": "s2",
+      "start": 9.266,
+      "duration": 9.731,
+      "audioStart": 9.646,
+      "audio": 8.731
+    },
+    {
+      "id": "s3",
+      "start": 18.997,
+      "duration": 9.591,
+      "audioStart": 19.377,
+      "audio": 8.591
+    },
+    {
+      "id": "s4",
+      "start": 28.588,
+      "duration": 10.195,
+      "audioStart": 28.968,
+      "audio": 9.195
+    },
+    {
+      "id": "s5",
+      "start": 38.783,
+      "duration": 11.449,
+      "audioStart": 39.163000000000004,
+      "audio": 10.449
+    },
+    {
+      "id": "s6",
+      "start": 50.232,
+      "duration": 8.198,
+      "audioStart": 50.612,
+      "audio": 7.198
+    },
+    {
+      "id": "s7",
+      "start": 58.43,
+      "duration": 7.92,
+      "audioStart": 58.81,
+      "audio": 6.92
+    }
+  ]
+}

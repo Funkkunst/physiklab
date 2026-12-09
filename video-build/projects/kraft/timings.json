@@ -1,0 +1,55 @@
+{
+  "film": "kraft",
+  "total": 69.07400000000001,
+  "timings": [
+    {
+      "id": "s1",
+      "start": 0,
+      "duration": 10.66,
+      "audioStart": 0.38,
+      "audio": 9.66
+    },
+    {
+      "id": "s2",
+      "start": 10.66,
+      "duration": 10.056,
+      "audioStart": 11.040000000000001,
+      "audio": 9.056
+    },
+    {
+      "id": "s3",
+      "start": 20.716,
+      "duration": 9.963,
+      "audioStart": 21.096,
+      "audio": 8.963
+    },
+    {
+      "id": "s4",
+      "start": 30.679000000000002,
+      "duration": 11.217,
+      "audioStart": 31.059,
+      "audio": 10.217
+    },
+    {
+      "id": "s5",
+      "start": 41.896,
+      "duration": 10.474,
+      "audioStart": 42.276,
+      "audio": 9.474
+    },
+    {
+      "id": "s6",
+      "start": 52.370000000000005,
+      "duration": 8.802,
+      "audioStart": 52.75000000000001,
+      "audio": 7.802
+    },
+    {
+      "id": "s7",
+      "start": 61.172000000000004,
+      "duration": 7.502,
+      "audioStart": 61.55200000000001,
+      "audio": 6.502
+    }
+  ]
+}

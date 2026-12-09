@@ -1,0 +1,55 @@
+{
+  "film": "stromkreis",
+  "total": 62.571,
+  "timings": [
+    {
+      "id": "s1",
+      "start": 0,
+      "duration": 7.734,
+      "audioStart": 0.38,
+      "audio": 6.734
+    },
+    {
+      "id": "s2",
+      "start": 7.734,
+      "duration": 10.845,
+      "audioStart": 8.114,
+      "audio": 9.845
+    },
+    {
+      "id": "s3",
+      "start": 18.579,
+      "duration": 10.009,
+      "audioStart": 18.959,
+      "audio": 9.009
+    },
+    {
+      "id": "s4",
+      "start": 28.588,
+      "duration": 7.827,
+      "audioStart": 28.968,
+      "audio": 6.827
+    },
+    {
+      "id": "s5",
+      "start": 36.415,
+      "duration": 8.43,
+      "audioStart": 36.795,
+      "audio": 7.43
+    },
+    {
+      "id": "s6",
+      "start": 44.845,
+      "duration": 9.499,
+      "audioStart": 45.225,
+      "audio": 8.499
+    },
+    {
+      "id": "s7",
+      "start": 54.344,
+      "duration": 7.827,
+      "audioStart": 54.724000000000004,
+      "audio": 6.827
+    }
+  ]
+}
