@@ -1035,7 +1035,7 @@
         '<p class="lead">Vier kurze Lernfilme mit deutscher Sprecherstimme, echten Bildern und den wichtigsten Formeln. Jeder Film dauert etwa eine Minute – perfekt als Einstieg oder zum Wiederholen.</p>' +
       "</div></section>" +
       '<section class="section tight"><div class="container"><div class="video-grid large">' + V.map(videoCard).join("") + "</div>" +
-        '<div class="video-note"><span class="video-note-ico">' + icon("play") + '</span><div><b>So funktionieren die Filme</b><p>Jeder Film hat Kapitelmarken und ein Transkript. Du kannst direkt zu einer Stelle springen oder den Film einfach laufen lassen. Die Bilder stammen von Wikimedia Commons und sind unter den jeweiligen Lizenzen frei nutzbar – die Nachweise stehen auf jeder Videoseite.</p></div></div>' +
+        '<div class="video-note"><span class="video-note-ico">' + icon("play") + '</span><div><b>So funktionieren die Filme</b><p>Jeder Film hat Kapitelmarken und ein Transkript. Du kannst direkt zu einer Stelle springen oder den Film einfach laufen lassen. Die Bilder stammen von Wikimedia Commons und sind unter den jeweiligen Lizenzen frei nutzbar; die Musik wurde eigens für PhysikLab synthetisiert. Die Nachweise stehen auf jeder Videoseite.</p></div></div>' +
       "</div></section>" +
     "</div>";
   }
