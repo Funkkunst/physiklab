@@ -25,7 +25,7 @@ function run(id) {
   const timings = JSON.parse(fs.readFileSync(timingsPath, "utf8"));
   const total = timings.total;
   const current = path.join(SITE, "assets", "videos", id + ".mp4");
-  const backup = path.join(OUT, id + "-incompetech.mp4");
+  const backup = path.join(OUT, id + "-backup.mp4");
   if (fs.existsSync(current) && !fs.existsSync(backup)) fs.copyFileSync(current, backup);
 
   const voiceFiles = timings.timings.map(t => path.join(BUILD, id, t.id + ".mp3"));
