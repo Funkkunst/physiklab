@@ -37,7 +37,7 @@ const out = videos.map(function (v) {
     duration: timings.total,
     durationLabel: label(timings.total),
     music: "PhysikLab Theme",
-    musicNote: "Eigene, lokal synthetisierte Komposition – kein Incompetech-Track.",
+    musicNote: "Eigene, lokal synthetisierte Komposition für PhysikLab.",
     chapters: chapters,
     credits: credits
   };
