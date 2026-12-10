@@ -10,12 +10,14 @@ Vier kurze Lernfilme (ca. 60–70 s) für Klasse 9:
 ## Pipeline
 
 ```
-data/videos.mjs          Drehbücher: Szenen, Sprechertext, Bilder, Diagramme
-scripts/tts.mjs          ElevenLabs-Sprecher (deutsche Stimme)
+data/videos.mjs             Drehbücher: Szenen, Sprechertext, Bilder, Diagramme
+scripts/tts.mjs             ElevenLabs-Sprecher (deutsche Stimme)
+scripts/make-music.mjs      erzeugt den eigenen PhysikLab-Musikteppich
 scripts/build-projects.mjs  erzeugt projects/<id>/index.html + Timings
-scripts/export-site.mjs  schreibt ../../assets/js/videos.js
-projects/<id>/           vollständiges HyperFrames-Projekt
-out/<id>.mp4             gerenderte Filme
+scripts/export-site.mjs     schreibt ../../assets/js/videos.js
+scripts/remix-music.mjs     vertont fertige Filme neu (Video bleibt unverändert)
+projects/<id>/              vollständiges HyperFrames-Projekt
+out/<id>.mp4                gerenderte Filme
 ```
 
 ## Sprecher erzeugen
@@ -45,9 +47,16 @@ CC BY-SA). Die Nachweise erscheinen auf jeder Videoseite unter
 
 ## Musik
 
-Der Musikbett-Track ist „Bossa Antigua“ von Kevin MacLeod
-(incompetech.com), CC BY 4.0. Der Track wird unter der Sprecherstimme
-gemischt; bei einer Veröffentlichung muss der Nachweis erhalten bleiben.
+Das Musikbett ist eine **eigene, lokal synthetisierte Komposition**
+(„PhysikLab Theme“, 84 BPM, Dm9–B♭maj7–Fmaj7–Cadd9). Es wird mit
+`scripts/make-music.mjs` erzeugt und liegt als
+`assets/audio/physiklab-theme.mp3` bereit. Es enthält keine Aufnahme
+von Incompetech oder anderen Fremdquellen und kann frei mit den Filmen
+verwendet werden.
+
+Die fertigen Filme werden mit `scripts/remix-music.mjs` neu vertont:
+Das Video bleibt unverändert (`-c:v copy`), nur Sprecher und Musik
+werden neu gemischt.
 
 ## Aufbau einer Szene
 

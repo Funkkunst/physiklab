@@ -232,7 +232,7 @@ for (const v of videos) {
   // assets
   for (const img of v.images) copy(path.join(IMG, img + ".jpg"), path.join(proj, "assets", "img", img + ".jpg"));
   for (const s of v.scenes) copy(path.join(BUILD, v.id, s.id + ".mp3"), path.join(proj, "assets", "audio", s.id + ".mp3"));
-  copy(path.join(CHEM, "audio", "music.mp3"), path.join(proj, "assets", "audio", "music.mp3"));
+  copy(path.join(ROOT, "assets", "audio", "physiklab-theme.mp3"), path.join(proj, "assets", "audio", "music.mp3"));
   copy(path.join(CHEM, "audio", "whoosh.mp3"), path.join(proj, "assets", "audio", "whoosh.mp3"));
   copy(path.join(CHEM, "gsap.min.js"), path.join(proj, "assets", "gsap.min.js"));
   for (const f of fs.readdirSync(FONTS)) copy(path.join(FONTS, f), path.join(proj, "assets", "fonts", f));

@@ -12,6 +12,8 @@ window.PHYSIK_VIDEOS = [
     "poster": "assets/videos/bewegung.jpg",
     "duration": 66.75,
     "durationLabel": "1:07",
+    "music": "PhysikLab Theme",
+    "musicNote": "Eigene, lokal synthetisierte Komposition – kein Incompetech-Track.",
     "chapters": [
       {
         "t": 0,
@@ -92,6 +94,8 @@ window.PHYSIK_VIDEOS = [
     "poster": "assets/videos/kraft.jpg",
     "duration": 69.07400000000001,
     "durationLabel": "1:09",
+    "music": "PhysikLab Theme",
+    "musicNote": "Eigene, lokal synthetisierte Komposition – kein Incompetech-Track.",
     "chapters": [
       {
         "t": 0,
@@ -172,6 +176,8 @@ window.PHYSIK_VIDEOS = [
     "poster": "assets/videos/stromkreis.jpg",
     "duration": 62.571,
     "durationLabel": "1:03",
+    "music": "PhysikLab Theme",
+    "musicNote": "Eigene, lokal synthetisierte Komposition – kein Incompetech-Track.",
     "chapters": [
       {
         "t": 0,
@@ -252,6 +258,8 @@ window.PHYSIK_VIDEOS = [
     "poster": "assets/videos/linse.jpg",
     "duration": 65.868,
     "durationLabel": "1:06",
+    "music": "PhysikLab Theme",
+    "musicNote": "Eigene, lokal synthetisierte Komposition – kein Incompetech-Track.",
     "chapters": [
       {
         "t": 0,

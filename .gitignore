@@ -7,3 +7,4 @@ video-build/build/
 video-build/out/
 video-build/projects/*/assets/
 video-build/projects/*/.hyperframes/
+video-build/assets/audio/*.wav

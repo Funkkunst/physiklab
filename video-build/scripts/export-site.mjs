@@ -36,6 +36,8 @@ const out = videos.map(function (v) {
     poster: "assets/videos/" + v.id + ".jpg",
     duration: timings.total,
     durationLabel: label(timings.total),
+    music: "PhysikLab Theme",
+    musicNote: "Eigene, lokal synthetisierte Komposition – kein Incompetech-Track.",
     chapters: chapters,
     credits: credits
   };

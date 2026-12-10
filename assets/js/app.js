@@ -1064,9 +1064,9 @@
           "</div>" +
           '<aside class="video-side">' +
             '<div class="side-card"><h4>Passendes Thema</h4><p class="small muted">' + esc(t ? t.short : "") + '</p><a class="text-link" style="margin-top:8px" href="#/thema/' + v.topic + '">Zum Thema ' + icon("arrow") + "</a></div>" +
-            '<div class="side-card"><h4>Bildnachweise</h4><ul class="credit-list">' + v.credits.map(function (c) {
+            '<div class="side-card"><h4>Bild &amp; Musik</h4><ul class="credit-list">' + v.credits.map(function (c) {
               return "<li><b>" + esc(c.artist) + "</b><span>" + esc(c.license) + '</span><a href="' + esc(c.page) + '" target="_blank" rel="noopener">Wikimedia Commons ↗</a></li>';
-            }).join("") + "</ul></div>" +
+            }).join("") + "</ul><p class=\"credit-music\"><b>" + esc(v.music || "PhysikLab Theme") + "</b><span>" + esc(v.musicNote || "Eigene Komposition.") + "</span></p></div>" +
             '<div class="side-card"><h4>Weiterlernen</h4><p class="small muted">Teste dein Wissen mit den Quizfragen zu diesem Thema.</p><a class="text-link" style="margin-top:8px" href="#/thema/' + v.topic + '">Zum Quiz ' + icon("arrow") + "</a></div>" +
           "</aside>" +
         "</div>" +
